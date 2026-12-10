@@ -1,6 +1,12 @@
 # AI use
-I used ChatGPT to generate and revise the website design, React interface, Express API, SQLite database, authentication, calculators and project documentation. AI also assisted with debugging and preparing deployment and demo instructions.
+# AI Usage Disclosure
 
-Course AI tier: to be classified using the instructor's tier definitions, which were not provided here. This was substantial code generation, not just proofreading.
+I used ChatGPT throughout the development of my Forex University website to assist with code generation, debugging, and documentation. This included substantial assistance with React, Express, SQLite, authentication, and API integration.
 
-My own changes and verification: to be completed after I review the code and run the application. No unperformed tests are claimed.
+I was involved in the development process by deciding how the application should function, identifying problems in the code, troubleshooting errors, and requesting changes to improve functionality. I also made decisions regarding the website's design, navigation, features, and overall structure.
+
+During development, I worked through issues involving the database connection, server configuration, and communication between the front end and back end.
+
+I tested the application locally and in production, managed the GitHub repository, and deployed the website through Render. I verified account functionality, journal operations, database persistence, and HTML validation.
+
+**AI Usage Tier:** Code generation and development assistance. 
